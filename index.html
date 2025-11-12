@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Character Encoding & Mobile Settings -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <!-- SEO Meta Tags -->
+    <title>
+      Hirwa Mao Morrison's Portfolio | Web Developer & IT Enthusiast
+    </title>
+    <meta
+      name="description"
+      content="Hirwa Mao Morrison's professional portfolio showcasing web development projects, IT skills, and certificates."
+    />
+    <meta
+      name="keywords"
+      content="Hirwa Mao Morrison, Portfolio, Web Developer, Projects, Certificates, HTML, CSS, JavaScript, IT"
+    />
+    <meta name="author" content="Hirwa Mao Morrison" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:title" content="Hirwa Mao Morrison's Portfolio" />
+    <meta
+      property="og:description"
+      content="Web Developer & IT Enthusiast | Crafting innovative digital solutions with clean code and modern design."
+    />
+    <meta property="og:image" content="assets/images/hero-placeholder.png" />
+    <meta property="og:url" content="https://your-portfolio.netlify.app" />
+    <meta property="og:type" content="website" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Hirwa Mao Morrison's Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Showcasing Hirwa Mao Morrison's projects, skills, and certificates."
+    />
+    <meta name="twitter:image" content="assets/images/hero-placeholder.png" />
+
+    <!-- Favicon & Theme Color -->
+    <link rel="icon" href="https://via.placeholder.com/32" />
+    <meta name="theme-color" content="#7c5cff" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-container">
+        <a href="#home" class="logo">Morrison</a>
+        <nav class="site-nav" aria-label="Primary">
+          <button
+            class="theme-toggle"
+            aria-label="Toggle theme"
+            title="Toggle light/dark mode"
+          >
+            <span class="theme-icon">🌙</span>
+          </button>
+          <button
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="primary-menu"
+            aria-label="Toggle navigation"
+          >
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+          <ul id="primary-menu" class="menu">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#certificates" class="nav-link">Certificates</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="section hero">
+        <div class="container grid two-col">
+          <div class="hero-text reveal">
+            <h1>Hi, I'm <span class="accent">Hirwa Mao Morrison</span></h1>
+            <p class="lead">
+              Web Developer & IT Enthusiast | Crafting innovative digital solutions with clean code and modern design.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn primary">View Projects</a>
+              <a href="#contact" class="btn outline">Contact Me</a>
+            </div>
+          </div>
+          <div class="hero-media reveal">
+            <img
+              src="ChatGPT Image Nov 6, 2025, 08_51_53 AM.png"
+              alt="Morrison profile placeholder"
+              class="hero-image"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container narrow reveal">
+          <h2 class="section-title">About Me</h2>
+          <p>
+            I'm Hirwa Mao Morrison, a dedicated Web Developer and IT professional with a passion for creating 
+            innovative digital solutions. Currently pursuing BTEC Pearson IT, I specialize in web development, 
+            software engineering, and IT systems management. My expertise spans front-end and back-end technologies, 
+            with a focus on building responsive, accessible, and performant web applications.
+          </p>
+          <p>
+            Through hands-on experience, I've developed proficiency in modern web technologies and best practices. 
+            I've successfully delivered projects including mobile applications, business websites, and data-driven 
+            systems, always prioritizing clean code, user experience, and scalable architecture. I'm committed to 
+            continuous learning and staying current with industry trends to deliver cutting-edge solutions.
+          </p>
+        </div>
+      </section>
+
+      <section id="skills" class="section alt">
+        <div class="container reveal">
+          <h2 class="section-title">Skills</h2>
+          <ul class="skills-list">
+            <li class="skill">HTML5</li>
+            <li class="skill">CSS3</li>
+            <li class="skill">JavaScript</li>
+            <li class="skill">Responsive Design</li>
+            <li class="skill">Git & GitHub</li>
+            <li class="skill">Web Accessibility</li>
+            <li class="skill">UI/UX Design</li>
+            <li class="skill">Project Management</li>
+            <li class="skill">IT Systems</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container reveal">
+          <h2 class="section-title">Projects</h2>
+          <div class="cards-grid">
+            <article class="card">
+              <img
+                src="https://via.placeholder.com/300x200"
+                alt="Project placeholder"
+                class="card-image"
+              />
+              <div class="card-body">
+                <h3 class="card-title">Project Alpha</h3>
+                <p class="card-text">
+                  A fictional web app showcasing modern UI patterns and
+                  performance.
+                </p>
+                <div class="card-actions">
+                  <a href="#" class="btn small">Live Demo</a>
+                  <a href="#" class="btn small outline">Source</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <img
+                src="https://via.placeholder.com/300x200"
+                alt="Project placeholder"
+                class="card-image"
+              />
+              <div class="card-body">
+                <h3 class="card-title">Project Beta</h3>
+                <p class="card-text">
+                  A sample SPA with smooth navigation and accessible components.
+                </p>
+                <div class="card-actions">
+                  <a href="#" class="btn small">Live Demo</a>
+                  <a href="#" class="btn small outline">Source</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <img
+                src="https://via.placeholder.com/300x200"
+                alt="Project placeholder"
+                class="card-image"
+              />
+              <div class="card-body">
+                <h3 class="card-title">Project Gamma</h3>
+                <p class="card-text">
+                  A design system exploration with reusable patterns and
+                  theming.
+                </p>
+                <div class="card-actions">
+                  <a href="#" class="btn small">Live Demo</a>
+                  <a href="#" class="btn small outline">Source</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="certificates" class="section alt">
+        <div class="container reveal">
+          <h2 class="section-title">Certificates</h2>
+          <div class="cert-grid">
+            <img
+              src="https://via.placeholder.com/300x200"
+              alt="Certificate placeholder"
+            />
+            <img
+              src="https://via.placeholder.com/300x200"
+              alt="Certificate placeholder"
+            />
+            <img
+              src="https://via.placeholder.com/300x200"
+              alt="Certificate placeholder"
+            />
+            <img
+              src="https://via.placeholder.com/300x200"
+              alt="Certificate placeholder"
+            />
+            <img
+              src="https://via.placeholder.com/300x200"
+              alt="Certificate placeholder"
+            />
+            <img
+              src="https://via.placeholder.com/300x200"
+              alt="Certificate placeholder"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container reveal">
+          <h2 class="section-title">Get In Touch</h2>
+          <p style="text-align: center; color: var(--muted); margin-bottom: 32px; max-width: 600px; margin-left: auto; margin-right: auto;">
+            I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. 
+            Feel free to reach out through the form below or connect with me directly.
+          </p>
+          <form
+            id="contact-form"
+            class="contact-form"
+            method="POST"
+            action="https://formsubmit.co/morrisonmao2020@gmail.com"
+            novalidate
+          >
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your name"
+                required
+              />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Your message"
+                required
+              ></textarea>
+            </div>
+            <input
+              type="hidden"
+              name="_subject"
+              value="New Contact Form Message - Morrison Portfolio"
+            />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="box" />
+            <input type="hidden" name="_autoresponse" value="Thank you for contacting me! I'll get back to you soon." />
+            <div class="form-actions">
+              <button type="submit" class="btn primary">Send Message</button>
+            </div>
+            <p
+              id="form-status"
+              class="form-status"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Hirwa Mao Morrison. All rights reserved.</p>
+        <p style="margin-top: 8px; font-size: 0.9rem;">
+          <a href="mailto:morrisonmao2020@gmail.com" style="color: var(--primary); text-decoration: underline;">morrisonmao2020@gmail.com</a>
+        </p>
+      </div>
+    </footer>
+
+    <noscript>
+      <div class="no-js container">
+        This site works better with JavaScript enabled.
+      </div>
+    </noscript>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
